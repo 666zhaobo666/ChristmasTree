@@ -1,0 +1,7 @@
+{
+  "name": "Jewel Christmas Tree",
+  "description": "A 3D interactive Christmas tree visualization using Three.js and MediaPipe for hand gesture control, featuring automatic photo loading.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
